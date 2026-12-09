@@ -1,0 +1,130 @@
+[
+  {
+    "id": "prefix-hvc",
+    "sistema_o_ambito": "Famicom",
+    "codigo_o_elemento": "HVC-xx",
+    "significado": "Home Video Computer official cartridge/accessory prefix",
+    "como_verificarlo": "HVC-001 = console; game carts carry 2-letter code like HVC-SM (Super Mario)",
+    "impacto_valor_coleccionista": "Paper-box Famicom games before plastic clamshells command high CIB premiums"
+  },
+  {
+    "id": "prefix-shvc",
+    "sistema_o_ambito": "Super Famicom",
+    "codigo_o_elemento": "SHVC-xxxx-JPN",
+    "significado": "Super Home Video Computer (NTSC-J cart/box/manual match)",
+    "como_verificarlo": "All 3 pieces (cart, manual, box) share matching 2-4 letter game ID",
+    "impacto_valor_coleccionista": "First prints have original SHVC cardboard tray + caution pamphlet + Reg Card"
+  },
+  {
+    "id": "prefix-nus",
+    "sistema_o_ambito": "Nintendo 64 JP",
+    "codigo_o_elemento": "NUS-xxxx-JPN",
+    "significado": "Nintendo Ultra Sixty-four official NTSC-J ID",
+    "como_verificarlo": "Printed on front label, box flap, and back of manual",
+    "impacto_valor_coleccionista": "Boxed N64 JP titles with crisp corners & inserts far outvalue loose carts"
+  },
+  {
+    "id": "prefix-dol",
+    "sistema_o_ambito": "Nintendo GameCube JP",
+    "codigo_o_elemento": "DOL-xxxx-JPN",
+    "significado": "Dolphin (GameCube) JP slipcase + mini-DVD disc",
+    "como_verificarlo": "Outer cardboard sleeve (sleeves are fragile!) wraps inner clear mini-case",
+    "impacto_valor_coleccionista": "Intact outer printed slipcase + Club Nintendo/Reg card = true Japanese CIB"
+  },
+  {
+    "id": "prefix-dmg-cgb-agb",
+    "sistema_o_ambito": "Game Boy / GBC / GBA",
+    "codigo_o_elemento": "DMG / CGB / AGB-xxxx-JPN",
+    "significado": "Official portable cartridge/box/insert code",
+    "como_verificarlo": "Box width varies (DMG taller vs GBA wide cardboard)",
+    "impacto_valor_coleccionista": "Tiny cardboard GBA/GB boxes with intact white tray + bags are rare in mint shape"
+  },
+  {
+    "id": "prefix-t-sega",
+    "sistema_o_ambito": "Sega Mega Drive / Saturn / Dreamcast (3rd Party)",
+    "codigo_o_elemento": "T-xxxxxG / T-xxxxxM",
+    "significado": "Third-party Japanese Sega licensed publisher code (first 2-3 digits = publisher ID)",
+    "como_verificarlo": "e.g. T-12 = Capcom, T-143 = Atlus, T-95 = Konami",
+    "impacto_valor_coleccionista": "First print spine Obi matches exact T-code; reprints use 'Satakore' or 'Dorikore' banners"
+  },
+  {
+    "id": "prefix-gs-hdr",
+    "sistema_o_ambito": "Sega Saturn / Dreamcast (1st Party)",
+    "codigo_o_elemento": "GS-9xxx (Saturn) / HDR-0xxx (Dreamcast)",
+    "significado": "Sega Enterprises first-party internal catalog code",
+    "como_verificarlo": "Printed on case spine, Obi strip, disc & manual back",
+    "impacto_valor_coleccionista": "Required to verify authentic original manual & spine card match"
+  },
+  {
+    "id": "prefix-slps",
+    "sistema_o_ambito": "PlayStation 1 & 2 (3rd Party)",
+    "codigo_o_elemento": "SLPS-xxxxx / SLPM-xxxxx",
+    "significado": "Sony Licensing PlayStation Software (retail NTSC-J)",
+    "como_verificarlo": "SLPS = launch/early numbering system; SLPM = newer 2xxx/6xxxx Japanese releases",
+    "impacto_valor_coleccionista": "Original black/white/picture labels vs 'PlayStation the Best' yellow/silver banner"
+  },
+  {
+    "id": "prefix-scps",
+    "sistema_o_ambito": "PlayStation 1 & 2 (Sony 1st Party)",
+    "codigo_o_elemento": "SCPS-xxxxx",
+    "significado": "Sony Computer Entertainment Japan 1st-party software code",
+    "como_verificarlo": "Covers Gran Turismo, Ape Escape, Shadow of the Colossus, ICO",
+    "impacto_valor_coleccionista": "Check manual + disc both show SCPS-xxxxx (not 'the Best' SLPM/SCPS-9xxxx)"
+  },
+  {
+    "id": "marker-obi",
+    "sistema_o_ambito": "CD / Saturn / Dreamcast / LaserDisc",
+    "codigo_o_elemento": "Obi / Spine Card (帯)",
+    "significado": "Folded paper strip wrapping the left spine of jewel cases & LD jackets",
+    "como_verificarlo": "Must display matching catalog code + Yen price (e.g. ¥5,800)",
+    "impacto_valor_coleccionista": "Collector gold standard: Japanese disc with original Obi is +30% to +100% value"
+  },
+  {
+    "id": "marker-hagaki",
+    "sistema_o_ambito": "All Cartridge & CD Systems",
+    "codigo_o_elemento": "Reg Card / Enquete Hagaki (アンケートハガキ)",
+    "significado": "Stamped Japanese customer survey postcard inside box",
+    "como_verificarlo": "Includes matching game code + publisher Tokyo address",
+    "impacto_valor_coleccionista": "Proves unstripped collector pedigree; boosts CIB completeness grade"
+  },
+  {
+    "id": "reprint-ps-best",
+    "sistema_o_ambito": "PlayStation 1 / 2 / PSP",
+    "codigo_o_elemento": "PlayStation the Best / PSone Books",
+    "significado": "Official budget reprint banner (yellow, grey, or white border)",
+    "como_verificarlo": "Uses SLPM-87xxx / SLPS-91xxx / PSone Books smaller spine",
+    "impacto_valor_coleccionista": "Great for playing cleanly; ~30-50% cheaper than 1st print Black Label"
+  },
+  {
+    "id": "reprint-satakore-dorikore",
+    "sistema_o_ambito": "Sega Saturn / Dreamcast",
+    "codigo_o_elemento": "Satakore (サタコレ) / Dorikore (ドリコレ)",
+    "significado": "Official budget reprint series (blue/yellow corner sash on cover)",
+    "como_verificarlo": "Distinct catalog range or reprint badge printed on Obi & cover",
+    "impacto_valor_coleccionista": "Exact same game code inside, lower collector rarity than 1st print"
+  },
+  {
+    "id": "reprint-shvc-np",
+    "sistema_o_ambito": "Super Famicom",
+    "codigo_o_elemento": "Nintendo Power / Flash Memory Cart (SHVC-MMSA)",
+    "significado": "Lawson convenience store writable white flash cartridge",
+    "como_verificarlo": "Clean white shell with thermal sticker printed in-store in late 1990s",
+    "impacto_valor_coleccionista": "Unique Japanese cultural artifact; check pre-loaded games on cart!"
+  },
+  {
+    "id": "condition-sunfade",
+    "sistema_o_ambito": "All Printed Boxes & Spines",
+    "codigo_o_elemento": "Sunfade / Yasuke (ヤケ / 日焼け)",
+    "significado": "UV bleaching on red/yellow inks (especially vertical Saturn/PS1 spines)",
+    "como_verificarlo": "Vibrant unbleached red/orange logos confirm dark storage",
+    "impacto_valor_coleccionista": "Zero sunfade pieces command top shelf collector pricing"
+  },
+  {
+    "id": "condition-super-potato-grade",
+    "sistema_o_ambito": "Collector Grading (Japan Standard)",
+    "codigo_o_elemento": "Mint / Rank A / Rank B / Junk",
+    "significado": "Standard Japanese shop grading: Complete CIB vs wear vs untested",
+    "como_verificarlo": "QuedeJapon tests every console & cart in Barcelona before listing",
+    "impacto_valor_coleccionista": "Eliminates 'Junk/Untested as-is' lottery common on Japanese auction proxies"
+  }
+]
