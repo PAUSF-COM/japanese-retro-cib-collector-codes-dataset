@@ -1,0 +1,18 @@
+{
+  "title": "Japanese Retro CIB & Collector Codes Dataset",
+  "id": "quedejapon/japanese-retro-cib-collector-codes-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "retro-gaming",
+    "japanese-collectibles",
+    "cib",
+    "obi-strip",
+    "catalog-codes",
+    "first-print"
+  ],
+  "description": "Japanese game catalog prefixes (HVC, SHVC, NUS, DOL, T-xxxx, GS, HDR, SLPS, SCPS), Obi spine cards, Hagaki reg cards & budget reprint identifiers vs first prints (EN/ES)."
+}
